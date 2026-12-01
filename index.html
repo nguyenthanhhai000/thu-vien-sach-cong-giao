@@ -114,13 +114,19 @@ const books=[
  {title:"Giáo lý Hội Thánh Công giáo",author:"Toà Thánh",category:"Giáo lý & Thần học",tone:"gold",desc:"Tổng hợp có hệ thống những nội dung chính yếu của đức tin và giáo huấn Công giáo."},
  {title:"Lần Chuỗi Mân Côi",author:"Nhiều tác giả",category:"Đức Mẹ",tone:"blue",desc:"Tài liệu hướng dẫn cầu nguyện với kinh Mân Côi và suy niệm các mầu nhiệm trong đời sống Đức Kitô."},
  {title:"Kể Chuyện Kinh Thánh Cho Bé",author:"Nhiều tác giả",category:"Thiếu nhi",tone:"green",desc:"Sách dành cho thiếu nhi, giúp các em làm quen với những câu chuyện và nhân vật trong Kinh Thánh."},
+ 
  {title:"Ngũ Thư",author:"Nhóm Phiên Dịch Các Giờ Kinh Phụng Vụ",category:"Cựu Ước",tone:"green",desc:"5 sách đầu tiên, còn gọi là Lề Luật: kể nguồn gốc thế giới, các tổ phụ (ông Áp-ra-ham, I-xa-ác, Gia-cóp) và giao ước (lời cam kết) Thiên Chúa lập với dân Người trên núi Xi-nai."},
  {title:"Sách Lịch Sử",author:"Nhóm Phiên Dịch Các Giờ Kinh Phụng Vụ",category:"Cựu Ước",tone:"green",desc:"Kể hành trình của dân Ít-ra-en từ khi vào Đất Hứa, qua thời các vua, những năm bị bắt sang Ba-by-lon (lưu đày) rồi được trở về quê hương."},
  {title:"Sách Giáo Huấn",author:"Nhóm Phiên Dịch Các Giờ Kinh Phụng Vụ",category:"Cựu Ước",tone:"green",desc:"Thơ ca, kinh nguyện và những lời khôn ngoan cho đời sống hằng ngày."},
- {title:"Sách Ngôn Sứ",author:"Nhóm Phiên Dịch Các Giờ Kinh Phụng Vụ",category:"Cựu Ước",tone:"green",desc:"Ngôn sứ (còn gọi là tiên tri) là những người được Thiên Chúa sai đến nói thay cho Người: nhắc nhở, cảnh báo và đem lại hy vọng cho dân.
-
-"},
- {title:"Kể Chuyện Kinh Thánh Cho Bé",author:"Nhiều tác giả",category:"Thiếu nhi",tone:"green",desc:"Sách dành cho thiếu nhi, giúp các em làm quen với những câu chuyện và nhân vật trong Kinh Thánh."}
+ {title:"Sách Ngôn Sứ",author:"Nhóm Phiên Dịch Các Giờ Kinh Phụng Vụ",category:"Cựu Ước",tone:"green",desc:"Ngôn sứ (còn gọi là tiên tri) là những người được Thiên Chúa sai đến nói thay cho Người: nhắc nhở, cảnh báo và đem lại hy vọng cho dân."},
+ 
+  {title:"Sách ",author:"Nhóm Phiên Dịch Các Giờ Kinh Phụng Vụ",category:"Tân Ước",tone:"gold",desc:""},
+ {title:"Sách Tin Mừng",author:"Nhóm Phiên Dịch Các Giờ Kinh Phụng Vụ",category:"Tân Ước",tone:"gold",desc:"Bốn sách kể về cuộc đời, lời giảng dạy, cái chết và sự phục sinh của Đức Giê-su. Nên bắt đầu đọc từ đây."},
+ {title:"Lịch sử Hội Thánh",author:"Nhóm Phiên Dịch Các Giờ Kinh Phụng Vụ",category:"Tân Ước",tone:"gold",desc:"Những bước đầu của Hội Thánh sau khi Chúa Giê-su lên trời."},
+ {title:"Thư Thánh Phao-lô",author:"Nhóm Phiên Dịch Các Giờ Kinh Phụng Vụ",category:"Tân Ước",tone:"gold",desc:"Những lá thư thánh Phao-lô gửi các cộng đoàn và môn đệ, giải thích đức tin và cách sống."},
+ {title:"Các Thư khác",author:"Nhóm Phiên Dịch Các Giờ Kinh Phụng Vụ",category:"Tân Ước",tone:"gold",desc:"Thư của các Tông Đồ khác gửi chung cho các tín hữu."},
+  
+  {title:"Kể Chuyện Kinh Thánh Cho Bé",author:"Nhiều tác giả",category:"Thiếu nhi",tone:"green",desc:"Sách dành cho thiếu nhi, giúp các em làm quen với những câu chuyện và nhân vật trong Kinh Thánh."}
 ];
 const cats=["Tất cả",...new Set(books.map(b=>b.category))];let active="Tất cả";
 const grid=document.getElementById("bookGrid"),search=document.getElementById("search"),sort=document.getElementById("sort");
