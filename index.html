@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Thư viện sách Công giáo – tra cứu và khám phá sách về Kinh Thánh, thần học, linh đạo và đời sống đức tin.">
+<title>Thư Viện Sách Công Giáo</title>
+<style>
+:root{--ink:#29251f;--muted:#746b5e;--gold:#a17b43;--gold2:#c6a66b;--cream:#f6f1e7;--paper:#fffdf8;--line:#e5dccb;--green:#334638}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+a{color:inherit}.topline{height:5px;background:linear-gradient(90deg,#344638,#a17b43,#d5bd8e,#344638)}
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+.wrap{width:min(1120px,92%);margin:auto}
+.masthead{text-align:center;padding:32px 0 22px}
+.cross{color:var(--gold);font-size:28px;line-height:1}
+.kicker{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin:10px 0 4px}
+h1{font-size:clamp(27px,4vw,42px);font-weight:normal;letter-spacing:1px;margin:0;color:#3b352b}
+.tagline{font-style:italic;color:var(--muted);margin:5px 0 0}
+nav{display:flex;justify-content:center;gap:28px;padding:12px 0;border-top:1px solid var(--line);font:12px Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase}
+nav a{text-decoration:none;color:#615744}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(115deg,rgba(34,48,37,.94),rgba(55,62,44,.88)),radial-gradient(circle at 80% 20%,#a17b43,transparent 45%);color:#fff;padding:48px 0}
+.hero-inner{display:grid;grid-template-columns:1.5fr .8fr;gap:30px;align-items:center}
+.hero h2{font-size:clamp(26px,4vw,39px);font-weight:normal;line-height:1.2;margin:0 0 12px}
+.hero p{color:#e7dfd0;max-width:620px;margin:0}
+.hero-quote{border-left:1px solid #c7ad7a;padding:8px 0 8px 22px;color:#e9dcc1;font-style:italic;font-size:18px}
+main{padding:38px 0 70px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}
+.section-head h2{font-size:26px;font-weight:normal;margin:0}
+.section-head p{margin:3px 0 0;color:var(--muted);font-size:14px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 16px}
+input,select{font:14px Arial,sans-serif;background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:12px 14px;color:var(--ink)}
+input{flex:1;min-width:220px}select{min-width:190px}
+input:focus,select:focus{outline:2px solid #d6c29b;outline-offset:1px}
+.categories{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 26px}
+.chip{border:1px solid var(--line);background:transparent;color:#655b4c;border-radius:20px;padding:7px 13px;cursor:pointer;font:12px Arial,sans-serif}
+.chip.active,.chip:hover{background:var(--green);border-color:var(--green);color:white}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.book{background:var(--paper);border:1px solid var(--line);padding:12px;transition:transform .2s,box-shadow .2s;cursor:pointer}
+.book:hover{transform:translateY(-3px);box-shadow:0 8px 22px #40351c14}
+.cover{height:205px;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;color:#f8f0dc;background:linear-gradient(145deg,#354638,#1e2b22);border:5px double #b99b62;position:relative;overflow:hidden}
+.cover:before{content:"";position:absolute;inset:8px;border:1px solid #c4a76d;opacity:.8}
+.cover.gold{background:linear-gradient(145deg,#9b7845,#59452b)}.cover.blue{background:linear-gradient(145deg,#344a5a,#1d2e3c)}.cover.burgundy{background:linear-gradient(145deg,#743f3e,#3d2428)}
+.cover-inner{position:relative;z-index:1}.cover .small{font:9px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#e4d2a8}.cover .booktitle{font-size:20px;line-height:1.2;margin:13px 0}.cover .ornament{color:#d8bd83;font-size:18px}
+.book h3{font-size:17px;line-height:1.3;font-weight:normal;margin:13px 0 4px}
+.author{font:12px Arial,sans-serif;color:var(--muted)}
+.book-cat{font:10px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-top:10px}
+.empty{grid-column:1/-1;text-align:center;padding:35px;border:1px dashed var(--line);color:var(--muted)}
+.about{background:#eee6d7;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0}
+.about h2{font-weight:normal;margin:0 0 8px;font-size:24px}.about p{max-width:760px;margin:0;color:#5f584d}
+footer{background:#28372d;color:#e7dfd0;text-align:center;padding:25px 0;font-size:13px}
+footer small{color:#bfb49f}
+.modal{position:fixed;inset:0;background:#171812b8;display:none;align-items:center;justify-content:center;padding:18px;z-index:5}
+.modal.show{display:flex}.dialog{background:var(--paper);width:min(560px,100%);padding:28px;border:1px solid var(--gold2);position:relative;max-height:90vh;overflow:auto}
+.close{position:absolute;right:14px;top:10px;border:0;background:none;font-size:25px;cursor:pointer;color:var(--muted)}
+.dialog h2{font-weight:normal;font-size:27px;margin:0 30px 4px 0}.dialog .meta{font:12px Arial,sans-serif;color:var(--gold);margin-bottom:18px}.dialog p{color:#5f584d}
+.note{font:12px Arial,sans-serif;color:var(--muted);margin-top:24px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(3,1fr)}.hero-inner{grid-template-columns:1fr}.hero-quote{display:none}}
+@media(max-width:600px){nav{gap:14px;font-size:10px}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.cover{height:180px}.cover .booktitle{font-size:17px}.section-head{display:block}.section-head p{margin-top:5px}}
+@media(max-width:380px){.grid{grid-template-columns:1fr 1fr}.cover{height:155px;padding:10px}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="wrap masthead">
+    <div class="cross">✠</div>
+    <div class="kicker">Kho tàng tri thức và đức tin</div>
+    <h1>THƯ VIỆN SÁCH CÔNG GIÁO</h1>
+    <p class="tagline">Đọc để hiểu biết · Suy niệm để sống đức tin</p>
+  </div>
+  <nav class="wrap"><a href="#trangchu">Trang chủ</a><a href="#thuvien">Thư viện</a><a href="#gioithieu">Giới thiệu</a></nav>
+</header>
+<section class="hero" id="trangchu">
+  <div class="wrap hero-inner">
+    <div><div class="kicker" style="color:#d6bd8d">Chào mừng bạn</div><h2>Mở một trang sách,<br>nuôi dưỡng một đời sống đức tin</h2><p>Khám phá những đầu sách về Kinh Thánh, giáo lý, linh đạo, các Thánh và đời sống gia đình Công giáo trong một không gian tra cứu thân thiện.</p></div>
+    <div class="hero-quote">“Lời Chúa là ngọn đèn soi cho con bước, là ánh sáng chỉ đường con đi.”<br><span style="font:11px Arial,sans-serif;letter-spacing:1px">— THÁNH VỊNH 119,105</span></div>
+  </div>
+</section>
+<main class="wrap" id="thuvien">
+  <div class="section-head"><div><h2>Khám phá thư viện</h2><p>Tìm kiếm sách theo tên, tác giả hoặc chủ đề.</p></div></div>
+  <div class="controls">
+    <input id="search" type="search" placeholder="⌕  Nhập tên sách hoặc tác giả..." aria-label="Tìm sách">
+    <select id="sort" aria-label="Sắp xếp"><option value="default">Sắp xếp mặc định</option><option value="title">Tên sách A–Z</option><option value="author">Tác giả A–Z</option></select>
+  </div>
+  <div class="categories" id="categories"></div>
+  <div class="grid" id="bookGrid"></div>
+  <p class="note">* Danh sách hiện tại là dữ liệu mẫu để bạn xem cách trình bày. Hãy thay bằng thông tin sách đã được kiểm chứng và có quyền sử dụng hình bìa/nội dung.</p>
+</main>
+<section class="about" id="gioithieu"><div class="wrap"><h2>Về thư viện</h2><p>Thư viện Sách Công giáo là không gian giới thiệu và tra cứu các ấn phẩm giúp độc giả tìm hiểu Kinh Thánh, giáo huấn Hội Thánh, đời sống cầu nguyện và chứng tá đức tin. Nội dung được sắp xếp theo chủ đề để việc tìm đọc trở nên thuận tiện hơn.</p></div></section>
+<footer><div class="wrap">✠ THƯ VIỆN SÁCH CÔNG GIÁO ✠<br><small>Tri thức · Đức tin · Hy vọng</small></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><button class="close" id="close" aria-label="Đóng">×</button><h2 id="modalTitle"></h2><div class="meta" id="modalMeta"></div><p id="modalDesc"></p><p class="note">Bạn có thể bổ sung ISBN, nhà xuất bản, năm xuất bản và đường dẫn mua/đọc hợp pháp cho từng đầu sách.</p></div></div>
+<script>
+const books=[
+ {title:"Kinh Thánh",author:"Nhóm Phiên Dịch Các Giờ Kinh Phụng Vụ",category:"Kinh Thánh",tone:"gold",desc:"Bộ sách nền tảng của đời sống Kitô hữu, gồm Cựu Ước và Tân Ước. Hãy bổ sung thông tin ấn bản cụ thể mà thư viện đang giới thiệu."},
+ {title:"Youcat – Giáo lý Hội Thánh Công giáo",author:"Hội đồng Giám mục Đức",category:"Giáo lý & Thần học",tone:"blue",desc:"Sách trình bày những nội dung căn bản của đức tin Công giáo theo hình thức hỏi và đáp, hướng đến độc giả trẻ."},
+ {title:"Đường Hy Vọng",author:"Đức Hồng y Phanxicô Xaviê Nguyễn Văn Thuận",category:"Linh đạo",tone:"burgundy",desc:"Những suy tư ngắn gọn về đời sống đức tin, niềm hy vọng và sự trung thành với Chúa trong hoàn cảnh thường ngày."},
+ {title:"Truyện Các Thánh",author:"Nhiều tác giả",category:"Các Thánh",tone:"green",desc:"Giới thiệu cuộc đời và chứng tá của các Thánh, giúp độc giả tìm hiểu những mẫu gương sống Tin Mừng."},
+ {title:"Giáo lý Hội Thánh Công giáo",author:"Toà Thánh",category:"Giáo lý & Thần học",tone:"gold",desc:"Tổng hợp có hệ thống những nội dung chính yếu của đức tin và giáo huấn Công giáo."},
+ {title:"Lần Chuỗi Mân Côi",author:"Nhiều tác giả",category:"Đức Mẹ",tone:"blue",desc:"Tài liệu hướng dẫn cầu nguyện với kinh Mân Côi và suy niệm các mầu nhiệm trong đời sống Đức Kitô."},
+ {title:"Gia Đình Sống Đức Tin",author:"Nhiều tác giả",category:"Gia đình",tone:"burgundy",desc:"Chủ đề tham khảo về đời sống hôn nhân, giáo dục con cái và xây dựng gia đình theo tinh thần Tin Mừng."},
+ {title:"Kể Chuyện Kinh Thánh Cho Bé",author:"Nhiều tác giả",category:"Thiếu nhi",tone:"green",desc:"Sách dành cho thiếu nhi, giúp các em làm quen với những câu chuyện và nhân vật trong Kinh Thánh."}
+];
+const cats=["Tất cả",...new Set(books.map(b=>b.category))];let active="Tất cả";
+const grid=document.getElementById("bookGrid"),search=document.getElementById("search"),sort=document.getElementById("sort");
+function renderCats(){document.getElementById("categories").innerHTML=cats.map(c=>`<button class="chip ${c===active?'active':''}" data-cat="${c}">${c}</button>`).join("");document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.cat;renderCats();renderBooks()}))}
+function renderBooks(){let q=search.value.trim().toLocaleLowerCase("vi");let list=books.filter(b=>(active==="Tất cả"||b.category===active)&&(`${b.title} ${b.author} ${b.category}`).toLocaleLowerCase("vi").includes(q));if(sort.value==="title")list.sort((a,b)=>a.title.localeCompare(b.title,"vi"));if(sort.value==="author")list.sort((a,b)=>a.author.localeCompare(b.author,"vi"));grid.innerHTML=list.length?list.map((b,i)=>`<article class="book" tabindex="0" role="button" data-index="${books.indexOf(b)}" aria-label="Xem ${b.title}"><div class="cover ${b.tone}"><div class="cover-inner"><div class="small">Thư viện sách Công giáo</div><div class="ornament">✠</div><div class="booktitle">${b.title}</div><div class="small">${b.author}</div></div></div><h3>${b.title}</h3><div class="author">${b.author}</div><div class="book-cat">${b.category}</div></article>`).join(""):'<div class="empty">Không tìm thấy sách phù hợp. Hãy thử từ khóa khác.</div>';document.querySelectorAll(".book").forEach(el=>{const open=()=>showBook(books[Number(el.dataset.index)]);el.addEventListener("click",open);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}})})}
+function showBook(b){document.getElementById("modalTitle").textContent=b.title;document.getElementById("modalMeta").textContent=b.author+"  ·  "+b.category;document.getElementById("modalDesc").textContent=b.desc;document.getElementById("modal").classList.add("show")}
+function closeModal(){document.getElementById("modal").classList.remove("show")}
+search.addEventListener("input",renderBooks);sort.addEventListener("change",renderBooks);document.getElementById("close").addEventListener("click",closeModal);document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")closeModal()});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});renderCats();renderBooks();
+</script>
+</body>
+</html>
